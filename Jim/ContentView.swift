@@ -1,24 +1,13 @@
-//
-//  ContentView.swift
-//  Jim
-//
-//  Created by Michael Chang on 1/25/26.
-//
-
+import SwiftData
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        WorkoutsView()
     }
 }
 
 #Preview {
     ContentView()
+        .modelContainer(for: Workout.self, inMemory: true)
 }
